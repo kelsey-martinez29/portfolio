@@ -1,0 +1,25 @@
+# Kelsey Martinez | 3D Portfolio
+
+> Kelsey Martinez is a computer science student at California State University, Sacramento and an AI trainer and data annotator at Handshake AI. Her portfolio covers assistive AI, programming education, and backend development.
+
+The portfolio is an interactive 3D site. Use the room navigation to explore About, Skills, Experience, Projects, and Contact.
+
+### Featured work
+
+- **Echo** — Kelsey co-developed an assistive communication prototype using personalized speech calibration for people with aphasia or dysarthria. Echo won the Grand Prize at the Capital Hacks AI Hackathon. The backend uses Python, FastAPI, and MongoDB and was deployed on Render.
+- **RadLens** — A radiologist-assistive prototype built at SacHacks RX. It supports image uploads, AI-generated findings, and comparison of prior and current scans.
+- **Haven** — A Ring Appstore Challenge finalist concept for at-home care coordination with caregiver checklists, visit notes, and daily summaries.
+- **ScoutCode AI** — An educational platform for Scouts learning programming. Kelsey built six learning modules, coding exercises, progress tracking, and a counselor dashboard as part of her volunteer work with Troop 99.
+
+### Skills and education
+
+- Technical skills include Python, Java, C, C++, C#, SQL, FastAPI, MongoDB, and AI evaluation.
+- B.S. in Computer Science, California State University, Sacramento, expected Fall 2027.
+- A.S. in Computer Science, American River College, May 2025.
+
+## Portfolio and profiles
+
+- [3D portfolio](https://kelsey-martinez29.github.io/portfolio/) — Interactive portfolio with work experience, education, projects, and contact information.
+- [Portfolio content](https://raw.githubusercontent.com/kelsey-martinez29/portfolio/main/data/portfolio.json) — The structured data used by the interactive portfolio.
+- [GitHub](https://github.com/kelsey-martinez29) — Kelsey's GitHub profile.
+- [LinkedIn](https://www.linkedin.com/in/kelsey-martinez) — Kelsey's professional profile.
