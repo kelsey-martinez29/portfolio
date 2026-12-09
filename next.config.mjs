@@ -3,7 +3,7 @@ const pagesBuild = process.env.GITHUB_PAGES_BUILD === "true"
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   devIndicators: false,
-  ...(pagesBuild ? { output: "export" } : { distDir: ".next-local" }),
+  ...(pagesBuild ? { output: "export", trailingSlash: true } : { distDir: ".next-local" }),
   basePath: process.env.NEXT_PUBLIC_PAGES_BASE_PATH ?? "",
 
   typescript: {

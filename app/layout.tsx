@@ -4,6 +4,7 @@ import { Inter, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { ThemeProvider } from "@/components/theme-provider"
 import "./globals.css"
+import { siteUrl } from "@/lib/site"
 import portfolioData from "@/data/portfolio.json"
 
 const inter = Inter({
@@ -23,13 +24,15 @@ const pageTitle = `${personal.name} | 3D Portfolio`
 
 export const metadata: Metadata = {
   title: pageTitle,
-  description: personal.tagline,
+  description: `${personal.name} is a computer science student and AI developer. Explore Echo, RadLens, Haven, ScoutCode AI, and her technical experience.`,
+  alternates: { canonical: siteUrl },
   keywords: [personal.name, personal.title, ...personal.specializations],
   authors: [{ name: personal.name }],
   openGraph: {
     title: pageTitle,
     description: personal.tagline,
     type: "website",
+    url: siteUrl,
   },
   icons: {
     icon: [

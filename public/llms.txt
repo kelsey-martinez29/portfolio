@@ -19,6 +19,7 @@ The portfolio is an interactive 3D site. Use the room navigation to explore Abou
 
 ## Portfolio and profiles
 
+- [Text portfolio](https://kelsey-martinez29.github.io/portfolio/profile/) — A version of the portfolio that works without JavaScript.
 - [3D portfolio](https://kelsey-martinez29.github.io/portfolio/) — Interactive portfolio with work experience, education, projects, and contact information.
 - [Portfolio content](https://raw.githubusercontent.com/kelsey-martinez29/portfolio/main/data/portfolio.json) — The structured data used by the interactive portfolio.
 - [GitHub](https://github.com/kelsey-martinez29) — Kelsey's GitHub profile.

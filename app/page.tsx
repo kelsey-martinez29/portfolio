@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import dynamic from "next/dynamic"
 import { Suspense } from "react"
 import portfolioData from "@/data/portfolio.json"
@@ -26,10 +27,13 @@ function LoadingScreen() {
 
 export default function Home() {
   return (
-    <main className="h-screen w-full overflow-hidden">
+    <main className="relative h-screen w-full overflow-hidden">
       <Suspense fallback={<LoadingScreen />}>
         <House3D />
       </Suspense>
+      <Link href="/profile/" className="absolute left-3 top-16 z-20 rounded-md bg-background/85 px-2.5 py-1.5 text-xs font-medium text-foreground underline backdrop-blur-sm">
+        Text portfolio
+      </Link>
     </main>
   )
 }
