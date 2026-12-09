@@ -1,0 +1,215 @@
+{
+  "personal": {
+    "name": "Kelsey Martinez",
+    "title": "Computer Science Student & AI Developer",
+    "greeting": "Hello, I'm",
+    "tagline": "I build assistive AI prototypes and tools for learning.",
+    "specializations": [
+      "Python",
+      "FastAPI",
+      "AI Evaluation",
+      "MongoDB"
+    ],
+    "email": "kelseymartinez12@gmail.com",
+    "github": "https://github.com/kelsey-martinez29",
+    "linkedin": "https://www.linkedin.com/in/kelsey-martinez",
+    "location": "Sacramento, California",
+    "availability": "Connect with me by email or LinkedIn",
+    "copyright": "© Kelsey Martinez"
+  },
+  "navigation": [
+    {
+      "name": "About",
+      "href": "#about"
+    },
+    {
+      "name": "Skills",
+      "href": "#skills"
+    },
+    {
+      "name": "Experience",
+      "href": "#experience"
+    },
+    {
+      "name": "Projects",
+      "href": "#projects"
+    },
+    {
+      "name": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "about": {
+    "sectionTitle": "About Me",
+    "heading": "Building AI tools for accessibility and education",
+    "paragraphs": [
+      "I study computer science at California State University, Sacramento, and evaluate AI models at Handshake AI.",
+      "I co-developed Echo, an assistive communication prototype that won the Grand Prize at Capital Hacks AI Hackathon.",
+      "As a volunteer programming merit badge counselor, I teach Scouts and build ScoutCode AI to support their lessons and counselor review."
+    ],
+    "highlights": [
+      "computer science",
+      "assistive communication",
+      "ScoutCode AI"
+    ],
+    "stats": [
+      {
+        "value": "Grand Prize",
+        "label": "Capital Hacks AI"
+      },
+      {
+        "value": "Finalist",
+        "label": "Ring Appstore Challenge"
+      },
+      {
+        "value": "6",
+        "label": "ScoutCode AI modules"
+      },
+      {
+        "value": "2027",
+        "label": "Expected B.S. graduation"
+      }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Skills",
+    "heading": "Technical Skills",
+    "categories": [
+      {
+        "title": "Languages",
+        "skills": [
+          "Python",
+          "Java",
+          "C++",
+          "SQL",
+          "C",
+          "C#"
+        ]
+      },
+      {
+        "title": "AI & Backend",
+        "skills": [
+          "FastAPI",
+          "Amazon Bedrock Knowledge Bases",
+          "AWS S3",
+          "MongoDB",
+          "Oracle Database"
+        ]
+      },
+      {
+        "title": "Development Tools",
+        "skills": [
+          "Git",
+          "GitHub",
+          "Gradle",
+          "Render",
+          "Cloudflare Tunnel",
+          "VS Code",
+          "IntelliJ IDEA",
+          "Kiro IDE"
+        ]
+      },
+      {
+        "title": "CS Foundations",
+        "skills": [
+          "Object-Oriented Programming",
+          "Data Structures",
+          "Relational Databases",
+          "AI Evaluation"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "sectionTitle": "Experience",
+    "heading": "Experience & Education",
+    "items": [
+      {
+        "type": "work",
+        "title": "AI Trainer / Data Annotator",
+        "company": "Handshake AI",
+        "period": "Jan 2025 – Present",
+        "description": [
+          "Evaluate task execution in humanoid robot videos and label objects for localization.",
+          "Stress-test AI models with edge cases and document failure modes."
+        ]
+      },
+      {
+        "type": "work",
+        "title": "ScoutCode AI Developer & Merit Badge Counselor",
+        "company": "Troop 99 · Volunteer",
+        "period": "Jan 2026 – Present",
+        "description": [
+          "Teach weekly hands-on programming lessons to about eight Scouts.",
+          "Built six modules, coding exercises, login-code access, progress tracking, and a counselor dashboard."
+        ]
+      },
+      {
+        "type": "education",
+        "title": "B.S. in Computer Science",
+        "company": "California State University, Sacramento",
+        "period": "Expected Fall 2027",
+        "description": [
+          "MESA Engineering Program",
+          "Coursework in algorithms, Unix systems programming, software engineering, and databases."
+        ]
+      },
+      {
+        "type": "education",
+        "title": "A.S. in Computer Science",
+        "company": "American River College",
+        "period": "May 2025",
+        "description": [
+          "Coursework in discrete structures, C++ object-oriented programming, logic design, and assembly."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "heading": "Featured Work",
+    "items": [
+      {
+        "title": "Echo",
+        "description": "Grand Prize at Capital Hacks AI Hackathon. Co-developed an assistive communication prototype that uses personalized speech calibration for people with aphasia or dysarthria. Deployed the backend on Render and integrated MongoDB.",
+        "tags": [
+          "Python",
+          "FastAPI",
+          "MongoDB",
+          "Render"
+        ],
+        "featured": true,
+        "github": "",
+        "demo": ""
+      },
+      {
+        "title": "RadLens",
+        "description": "Built a radiologist-assistive prototype at SacHacks RX with image upload, AI-generated findings, and prior/current scan comparison. Connected a pretrained chest X-ray model through a local FastAPI service.",
+        "tags": [
+          "Python",
+          "FastAPI",
+          "Cloudflare Tunnel"
+        ],
+        "featured": true,
+        "github": "",
+        "demo": ""
+      },
+      {
+        "title": "Haven",
+        "description": "Ring Appstore Challenge finalist. Designed a concept for at-home care coordination with caregiver checklists, visit notes, and daily summaries.",
+        "tags": [
+          "Concept",
+          "Care coordination"
+        ],
+        "featured": true,
+        "github": "",
+        "demo": ""
+      }
+    ]
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "heading": "Let's Work Together",
+    "description": "Reach out to talk about software development, assistive technology, or AI evaluation."
+  }
+}
