@@ -195,15 +195,15 @@
         "demo": ""
       },
       {
-        "title": "Haven",
-        "description": "Ring Appstore Challenge finalist. Designed a concept for at-home care coordination with caregiver checklists, visit notes, and daily summaries.",
+        "title": "Haven: AI-Powered Care Concierge — Ring $500K Appstore Challenge Finalist",
+        "description": "Independent startup concept turning compatible Ring cameras and door sensors into a permission-based care coordination hub for older adults, families, and caregivers—covering caregiver checklists, scheduling, daily summaries, and delivery updates. Informational landing site live; core care-coordination app currently in initial setup.",
         "tags": [
           "Concept",
           "Care coordination"
         ],
         "featured": true,
-        "github": "",
-        "demo": ""
+        "github": "https://github.com/kelsey-martinez29/Haven",
+        "demo": "https://kelsey-martinez29.github.io/Haven/"
       }
     ]
   },

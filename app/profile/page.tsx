@@ -48,6 +48,12 @@ export default function ProfilePage() {
             <h3 className="text-lg font-semibold">{project.title}</h3>
             <p>{project.description}</p>
             <p className="text-sm text-muted-foreground">{project.tags.join(" · ")}</p>
+            {(project.github || project.demo) && (
+              <p className="flex flex-wrap gap-4 text-sm">
+                {project.github && <a className="text-primary underline" href={project.github}>GitHub</a>}
+                {project.demo && <a className="text-primary underline" href={project.demo}>Live site</a>}
+              </p>
+            )}
           </article>
         ))}
       </section>
