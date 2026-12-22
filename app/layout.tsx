@@ -24,7 +24,7 @@ const pageTitle = `${personal.name} | 3D Portfolio`
 
 export const metadata: Metadata = {
   title: pageTitle,
-  description: `${personal.name} is a computer science student and AI developer. Explore Echo, RadLens, Haven, ScoutCode AI, and her technical experience.`,
+  description: `${personal.name} is a computer science student and AI developer. Explore Echo, RadLens AI, Haven, ScoutCode AI, and her technical experience.`,
   alternates: { canonical: siteUrl },
   keywords: [personal.name, personal.title, ...personal.specializations],
   authors: [{ name: personal.name }],
