@@ -183,16 +183,19 @@
         "demo": ""
       },
       {
-        "title": "RadLens",
-        "description": "Built a radiologist-assistive prototype at SacHacks RX with image upload, AI-generated findings, and prior/current scan comparison. Connected a pretrained chest X-ray model through a local FastAPI service.",
+        "title": "RadLens AI — SacHacks RX (UC Davis) AI-assisted chest-imaging research workstation prototype",
+        "description": "Interactive chest X-ray review workstation with prior/current scan comparison, image upload workflows, and auto-loaded public NIH ChestX-ray14 reference studies (chehablab/NIHChestXR via Hugging Face Datasets API) running in zero-login reference_demo mode on Vercel, with optional custom inference endpoint support (RADLENS_*). Preliminary research outputs, not for clinical decision-making.",
         "tags": [
-          "Python",
-          "FastAPI",
-          "Cloudflare Tunnel"
+          "JavaScript",
+          "React",
+          "TanStack Start",
+          "Vite",
+          "Node.js",
+          "Tailwind CSS"
         ],
         "featured": true,
-        "github": "",
-        "demo": ""
+        "github": "https://github.com/kelsey-martinez29/RadLens-AI",
+        "demo": "https://radlens-ai.vercel.app"
       },
       {
         "title": "Haven: AI-Powered Care Concierge — Ring $500K Appstore Challenge Finalist",
