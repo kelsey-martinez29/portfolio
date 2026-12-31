@@ -106,12 +106,14 @@ function FloatingFrame({
   children,
   size = [4, 3],
   isDark = true,
+  htmlWidth = 400,
 }: {
   position: [number, number, number]
   rotation?: [number, number, number]
   children: React.ReactNode
   size?: [number, number]
   isDark?: boolean
+  htmlWidth?: number
 }) {
   const colors = isDark ? themeColors.dark : themeColors.light
 
@@ -130,7 +132,7 @@ function FloatingFrame({
         </mesh>
         {/* Content */}
         <Html transform position={[0, 0, 0.15]} scale={0.4} center>
-          <div className="w-[400px] text-center">{children}</div>
+          <div className="text-center" style={{ width: htmlWidth }}>{children}</div>
         </Html>
       </group>
     </Float>
@@ -1343,6 +1345,9 @@ function ExperienceRoom({ position, isDark = true }: { position: [number, number
 function ProjectsRoom({ position, isDark = true }: { position: [number, number, number]; isDark?: boolean }) {
   const { projects } = portfolioData
   const featuredProjects = projects.items.filter((p) => p.featured)
+  const aspect = useThree(({ size }) => size.width / size.height)
+  const narrow = aspect < 1
+  const compact = featuredProjects.length > 3 || narrow
 
   return (
     <Room position={position} color={isDark ? "#1c1917" : "#fef3c7"} isDark={isDark}>
@@ -1350,37 +1355,64 @@ function ProjectsRoom({ position, isDark = true }: { position: [number, number, 
         <h2 className="text-teal-400 text-2xl font-bold">{projects.heading}</h2>
       </FloatingFrame>
 
-      {featuredProjects.map((project, i) => (
-        <FloatingFrame key={i} position={[(i - 1) * 4.5, 1, -4]} size={[4, 3.5]} isDark={isDark}>
-          <div className="p-3 text-left">
-            <h3 className={`${isDark ? "text-white" : "text-slate-800"} text-base font-semibold mb-2`}>
-              {project.title}
-            </h3>
-            <p className={`${isDark ? "text-gray-400" : "text-gray-600"} text-xs mb-2`}>{project.description}</p>
-            <div className="flex flex-wrap gap-1 mb-2">
-              {project.tags.map((tag, j) => (
-                <span key={j} className="bg-teal-500/20 text-teal-300 px-1.5 py-0.5 rounded text-xs">
-                  {tag}
-                </span>
-              ))}
+      {featuredProjects.map((project, i) => {
+        let x = (i - (featuredProjects.length - 1) / 2) * 4.5
+        let y = 1
+        let size: [number, number] = [4, 3.5]
+        let htmlWidth = 400
+
+        if (narrow) {
+          const col = i % 2
+          const row = Math.floor(i / 2)
+          const colsInRow = i >= featuredProjects.length - (featuredProjects.length % 2) && featuredProjects.length % 2 === 1 ? 1 : 2
+          const colIndex = colsInRow === 1 ? 0 : col
+          x = (colIndex - (colsInRow - 1) / 2) * 2.55
+          y = 2.35 - row * 2.05
+          size = [2.4, 1.9]
+          htmlWidth = 190
+        } else if (featuredProjects.length > 3) {
+          const topCount = Math.ceil(featuredProjects.length / 2)
+          const onTopRow = i < topCount
+          const rowIndex = onTopRow ? i : i - topCount
+          const rowCount = onTopRow ? topCount : featuredProjects.length - topCount
+          x = (rowIndex - (rowCount - 1) / 2) * 3.7
+          y = onTopRow ? 2.05 : -1.45
+          size = [3.45, 2.85]
+          htmlWidth = 280
+        }
+
+        return (
+          <FloatingFrame key={i} position={[x, y, -4]} size={size} isDark={isDark} htmlWidth={htmlWidth}>
+            <div className={`p-2 text-left ${compact ? "max-h-[210px] overflow-y-auto" : "p-3"}`}>
+              <h3 className={`${isDark ? "text-white" : "text-slate-800"} ${narrow ? "text-sm" : "text-base"} font-semibold mb-2`}>
+                {project.title}
+              </h3>
+              <p className={`${isDark ? "text-gray-400" : "text-gray-600"} text-xs mb-2`}>{project.description}</p>
+              <div className="flex flex-wrap gap-1 mb-2">
+                {project.tags.map((tag, j) => (
+                  <span key={j} className="bg-teal-500/20 text-teal-300 px-1.5 py-0.5 rounded text-xs">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <div className="flex gap-2">
+                {project.github && <a
+                  href={project.github}
+                  className={`${isDark ? "text-gray-400 hover:text-teal-400" : "text-gray-600 hover:text-teal-500"} text-xs flex items-center gap-1`}
+                >
+                  <Github size={12} /> Code
+                </a>}
+                {project.demo && <a
+                  href={project.demo}
+                  className={`${isDark ? "text-gray-400 hover:text-teal-400" : "text-gray-600 hover:text-teal-500"} text-xs flex items-center gap-1`}
+                >
+                  <ExternalLink size={12} /> Demo
+                </a>}
+              </div>
             </div>
-            <div className="flex gap-2">
-              {project.github && <a
-                href={project.github}
-                className={`${isDark ? "text-gray-400 hover:text-teal-400" : "text-gray-600 hover:text-teal-500"} text-xs flex items-center gap-1`}
-              >
-                <Github size={12} /> Code
-              </a>}
-              {project.demo && <a
-                href={project.demo}
-                className={`${isDark ? "text-gray-400 hover:text-teal-400" : "text-gray-600 hover:text-teal-500"} text-xs flex items-center gap-1`}
-              >
-                <ExternalLink size={12} /> Demo
-              </a>}
-            </div>
-          </div>
-        </FloatingFrame>
-      ))}
+          </FloatingFrame>
+        )
+      })}
 
       <pointLight position={[0, 5, 0]} intensity={isDark ? 40 : 60} color="#f97316" />
       <ambientLight intensity={isDark ? 0.3 : 0.6} />
