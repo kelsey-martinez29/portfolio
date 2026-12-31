@@ -148,7 +148,7 @@
         "type": "education",
         "title": "B.S. in Computer Science",
         "company": "California State University, Sacramento",
-        "period": "Expected Fall 2027",
+        "period": "Expected December 2027",
         "description": [
           "MESA Engineering Program",
           "Coursework in algorithms, Unix systems programming, software engineering, and databases."
@@ -198,15 +198,46 @@
         "demo": "https://radlens-ai.vercel.app"
       },
       {
-        "title": "Haven: AI-Powered Care Concierge — Ring $500K Appstore Challenge Finalist",
-        "description": "Independent startup concept turning compatible Ring cameras and door sensors into a permission-based care coordination hub for older adults, families, and caregivers—covering caregiver checklists, scheduling, daily summaries, and delivery updates. Informational landing site live; core care-coordination app currently in initial setup.",
+        "title": "Haven: AI-Powered Care Concierge — Ring Appstore Challenge",
+        "description": "Working local prototype for the Ring Appstore Challenge: non-medical family care coordination. Ring account linking via OAuth, HMAC-verified webhooks from a real Ring Indoor Cam and door sensor, live view, a care circle with trust levels, tasks and calendar, PIN visit check-in, an AI concierge that drafts nightly care reports the caregiver edits and approves, and opt-in care history. Stack: Node.js/Express, PWA front end, SQLite, Cloudflare Workers AI. Local prototype, not yet publicly hosted or Ring-certified; targeting Ring Appstore launch Mar 1, 2027. Kelsey designed and directed the product, scope, compliance decisions, and real-device testing, and built it with AI coding tools.",
         "tags": [
-          "Concept",
-          "Care coordination"
+          "Node.js",
+          "Express",
+          "PWA",
+          "SQLite",
+          "Cloudflare Workers AI"
         ],
         "featured": true,
         "github": "https://github.com/kelsey-martinez29/Haven",
         "demo": "https://kelsey-martinez29.github.io/Haven/"
+      },
+      {
+        "title": "ScoutCode AI — Scouting America Programming merit badge learning platform",
+        "description": "Learning platform for the Scouting America Programming merit badge. Six merit badge modules mapped to the official requirements, Scout and counselor sign-ins with counselor review, and an in-browser Code Lab for Python, HTML/CSS/JS, and SQL. Stack: React, TypeScript, TanStack Start, Tailwind, Supabase, Cloudflare Workers. Kelsey defined scope and requirements; curriculum and Code Lab built with Grok Build.",
+        "tags": [
+          "React",
+          "TypeScript",
+          "TanStack Start",
+          "Tailwind",
+          "Supabase",
+          "Cloudflare Workers"
+        ],
+        "featured": true,
+        "github": "https://github.com/kelsey-martinez29/ScoutCode-AI",
+        "demo": "https://scoutcode-ai.kelseymartinez12.workers.dev"
+      },
+      {
+        "title": "OjoIQ — Meta Ray-Ban Display glasses app",
+        "description": "Meta Ray-Ban Display glasses app for Deaf and hard-of-hearing users. Snap with a live preview and 3-2-1 countdown, an 'I read:' box showing the text it saw, scrollable answers, and Neural Band handwriting for follow-ups, with no microphone. Stack: Next.js, React, TypeScript, Google Gemini. Status: v1.0.0 in Meta review. Kelsey's idea, design, and on-glasses testing, built with Grok Build.",
+        "tags": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Google Gemini"
+        ],
+        "featured": true,
+        "github": "",
+        "demo": ""
       }
     ]
   },
