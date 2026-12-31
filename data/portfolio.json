@@ -198,8 +198,8 @@
         "demo": "https://radlens-ai.vercel.app"
       },
       {
-        "title": "Haven: AI-Powered Care Concierge — Ring Appstore Challenge",
-        "description": "Working local prototype for the Ring Appstore Challenge: non-medical family care coordination. Ring account linking via OAuth, HMAC-verified webhooks from a real Ring Indoor Cam and door sensor, live view, a care circle with trust levels, tasks and calendar, PIN visit check-in, an AI concierge that drafts nightly care reports the caregiver edits and approves, and opt-in care history. Stack: Node.js/Express, PWA front end, SQLite, Cloudflare Workers AI. Local prototype, not yet publicly hosted or Ring-certified; targeting Ring Appstore launch Mar 1, 2027. Kelsey designed and directed the product, scope, compliance decisions, and real-device testing, and built it with AI coding tools.",
+        "title": "Haven: AI-Powered Care Concierge — Finalist, Ring $500K Appstore Challenge",
+        "description": "Finalist, Ring $500K Appstore Challenge. Working local prototype for non-medical family care coordination. Ring account linking via OAuth, HMAC-verified webhooks from a real Ring Indoor Cam and door sensor, live view, a care circle with trust levels, tasks and calendar, PIN visit check-in, an AI concierge that drafts nightly care reports the caregiver edits and approves, and opt-in care history. Stack: Node.js/Express, PWA front end, SQLite, Cloudflare Workers AI. Local prototype, not yet publicly hosted or Ring-certified; targeting Ring Appstore launch Mar 1, 2027. Kelsey designed and directed the product, scope, compliance decisions, and real-device testing, and built it with AI coding tools.",
         "tags": [
           "Node.js",
           "Express",
